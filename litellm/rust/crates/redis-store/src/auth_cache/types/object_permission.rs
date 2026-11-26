@@ -9,7 +9,7 @@ use crate::{DecodeError, FromValue, IntoValue};
 record! {
     /// `LiteLLM_ObjectPermissionTable.model_dump(mode="json")`, the value under
     /// [`AuthObject::ObjectPermission`](crate::auth_cache::AuthObject::ObjectPermission) and
-    /// nested in a cached key.
+    /// nested in a key's or a team's entry.
     pub struct ObjectPermissionEntry {
         object_permission_id: String = required!("object_permission_id"),
         mcp_servers: Option<Vec<String>> = Some(Vec::new()),

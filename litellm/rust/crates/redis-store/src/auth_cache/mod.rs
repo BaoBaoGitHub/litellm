@@ -12,7 +12,8 @@ use parking_lot::Mutex;
 pub use self::keys::AuthObject;
 pub use self::local::TeamRoster;
 pub use self::types::{
-    Bag, KeyEntry, Lists, MemberEntry, MemberRole, ObjectPermissionEntry, Settings,
+    Bag, BudgetLimitEntry, KeyEntry, Lists, MemberEntry, MemberRole, ModelTableEntry,
+    ObjectPermissionEntry, Settings, TeamEntry,
 };
 use crate::{
     Error, IntoValue, Number, Pending, RequestRedis, Send, codec,
